@@ -103,6 +103,11 @@ Contributions welcome — please read the [contribution guidelines](CONTRIBUTING
 must be governance-relevant, actively maintained or clearly labelled as prior art, and described in
 the project's own terms rather than in marketing language.
 
+## Maintainer
+
+Curated by [Ruiqi Tan](https://siliconawakening.tech/ruiqi-tan), who builds governed agent
+systems at [Silicon Awakening](https://siliconawakening.tech).
+
 ## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
